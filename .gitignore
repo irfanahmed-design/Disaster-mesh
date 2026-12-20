@@ -1,0 +1,43 @@
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+.navigation/
+
+# Android
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore and signing files
+*.jks
+*.keystore
+
+# Temporary files
+*.tmp
+*.swp
+
+# Firebase configuration (if sensitive)
+# google-services.json
+
+# Secrets
+secrets.properties
+
